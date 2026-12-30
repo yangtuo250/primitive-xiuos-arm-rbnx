@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: MulanPSL-2.0
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xiuos-arm-rbnx"
+version = "0.1.0"
+description = "XiUOS seven-axis arm Robonix primitive over gRPC"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MulanPSL-2.0"
+license-files = ["LICENSE"]
+dependencies = ["robonix-api>=1.1,<2"]
+
+[tool.setuptools]
+packages = ["xiuos_arm"]

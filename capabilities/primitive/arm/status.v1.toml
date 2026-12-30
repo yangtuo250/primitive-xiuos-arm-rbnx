@@ -1,0 +1,12 @@
+[contract]
+id = "robonix/primitive/arm/status"
+version = "1"
+kind = "primitive"
+idl = "xiuos_arm/srv/Status.srv"
+description = "Read provider lifecycle, drive, motion, collision and backend status."
+
+[mode]
+type = "rpc"
+
+[semantics]
+user_invocable = false

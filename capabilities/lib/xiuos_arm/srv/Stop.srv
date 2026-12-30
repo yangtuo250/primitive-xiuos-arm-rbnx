@@ -1,0 +1,8 @@
+# Abort motion and clear the servo stream while preserving the current enable state.
+---
+bool ok
+string message
+bool accepted
+bool stopped
+bool stationary_confirmed
+bool queue_cleared

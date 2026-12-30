@@ -1,0 +1,7 @@
+# Request a drive enable/disable state. Disabling does not mean the arm is stopped;
+# the provider aborts motion first. confirmed is only true when readback agrees.
+bool enabled
+---
+bool ok
+string message
+bool confirmed

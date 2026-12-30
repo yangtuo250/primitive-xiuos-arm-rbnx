@@ -1,0 +1,12 @@
+[contract]
+id = "robonix/primitive/arm/stop"
+version = "1"
+kind = "primitive"
+idl = "xiuos_arm/srv/Stop.srv"
+description = "Abort active motion and clear the servo stream without changing drive enable state."
+
+[mode]
+type = "rpc"
+
+[semantics]
+user_invocable = false

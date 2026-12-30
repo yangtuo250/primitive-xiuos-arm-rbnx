@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: MulanPSL-2.0
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+rbnx-build/
+rbnx-boot/
+build/
+dist/
+logs/
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.swp

@@ -1,0 +1,19 @@
+# Read the provider state without enabling or moving the arm.
+---
+bool ok
+string message
+bool active
+bool connected
+bool powered
+bool enabled
+bool estop
+bool in_pos
+bool motion_enabled
+bool joint_stream_active
+bool pose_motion_active
+bool collision_latched
+string backend
+string fault
+string[] joint_names
+float64[] lower_rad
+float64[] upper_rad

@@ -1,0 +1,31 @@
+# SPDX-License-Identifier: MulanPSL-2.0
+manifestVersion: 1
+package:
+  name: robonix.primitive.xiuos.arm
+  version: 0.1.0
+  description: XiUOS seven-axis arm provider over direct gRPC, with explicit enable and motion gating.
+  license: MulanPSL-2.0
+  tags: [primitive, arm, XiUOS, seven-axis, gRPC]
+  maintainers:
+    - XiUOS Robotics Team
+build: bash scripts/build.sh
+start: bash scripts/start.sh
+capabilities:
+  - name: robonix/primitive/arm/joint_states
+    transport: grpc
+  - name: robonix/primitive/arm/end_pose
+    transport: grpc
+  - name: robonix/primitive/arm/joint_command
+    transport: grpc
+  - name: robonix/primitive/arm/pos_command
+    transport: grpc
+  - name: robonix/primitive/arm/enable
+    transport: grpc
+    path: capabilities/primitive/arm/enable.v1.toml
+  - name: robonix/primitive/arm/stop
+    transport: grpc
+    path: capabilities/primitive/arm/stop.v1.toml
+  - name: robonix/primitive/arm/status
+    transport: grpc
+    path: capabilities/primitive/arm/status.v1.toml
+depends: []

@@ -1,0 +1,14 @@
+# Package-local control extension. The standard arm contracts do not carry an
+# enable operation; XiUOS deliberately requires an explicit enable command.
+[contract]
+id = "robonix/primitive/arm/enable"
+version = "1"
+kind = "primitive"
+idl = "xiuos_arm/srv/Enable.srv"
+description = "Explicitly request drive enable/disable and report state readback confirmation."
+
+[mode]
+type = "rpc"
+
+[semantics]
+user_invocable = false
